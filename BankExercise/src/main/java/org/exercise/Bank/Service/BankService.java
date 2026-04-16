@@ -8,8 +8,13 @@ public class BankService {
     public static void main(String[] args) {
         System.out.println("-------- PROBANDO SISTEMA --------");
 
+        //Inicializacion de las cuentas con saldos predefinidos
         CajaAhorro ahorro = new CajaAhorro(5000.0, "AA-001");
         CuentaCorriente corriente = new CuentaCorriente(2000.0, "AA-101");
+
+        System.out.println("\n[ESTADO INICIAL]");
+        System.out.println("Saldo inicial Cuenta Ahorro: $" + ahorro.getSaldo());
+        System.out.println("Saldo inicial Cuenta Corriente: $" + corriente.getSaldo());
 
         System.out.println("\n[OPERACIONES BASICAS]");
         ahorro.Depositar(1000);

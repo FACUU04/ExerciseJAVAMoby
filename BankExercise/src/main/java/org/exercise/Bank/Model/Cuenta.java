@@ -13,17 +13,17 @@ public abstract class Cuenta {
         if (monto > 0) {
             this.saldo += monto;
             System.out.println("Deposito realizado correctamente en " + numeroCuenta +
-                    ". \nSaldo Actualizado: " + saldo);
+                    ".\nMonto Depositado: $" + monto + "\nSaldo Actualizado: $" + saldo);
         }
     }
 
     public void Retirar(double monto) {
         if (monto <= saldo) {
             this.saldo -= monto;
-            System.out.println("Retiro exitoso de " + numeroCuenta + ". Saldo: " + saldo);
+            System.out.println("Retiro: $" + monto + " exitoso de " + numeroCuenta + ". Saldo: $" + saldo);
         } else {
             System.out.println("Saldo insuficiente para la extraccion en "
-                    + numeroCuenta + ". \nSaldo disponible: " + saldo);
+                    + numeroCuenta + ". \nSaldo disponible: $" + saldo);
         }
     }
 
